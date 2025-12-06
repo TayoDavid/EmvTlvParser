@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">EmvTlvParser</string>
+    <string name="header_text">EMV TLV Parser</string>
+    <string name="hex_label">Hex String Input:</string>
+    <string name="hint_text">Enter hex string (e.g., 6F1A8407A0000000031010A511500B5649534120435245444954)</string>
+    <string name="parse_btn">Parse TLV</string>
+    <string name="table_header">Parsed TLV Data:</string>
+    <string name="dash">--</string>
+    <string name="length">Length:</string>
+    <string name="tag">Tag:</string>
+    <string name="value">Value:</string>
+</resources>
